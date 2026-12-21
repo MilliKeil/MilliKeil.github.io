@@ -611,6 +611,45 @@ img.two-col {
   }
 }
 
+.plastic-surgery-container {
+  container-type: inline-size;
+}
+
+.plastic-surgery-gallery {
+  width: max-content;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  gap: 0;
+  cursor: pointer;
+  animation: scrollPlasticSurgery 60s linear infinite alternate;
+}
+
+.plastic-surgery-gallery.is-paused {
+  animation-play-state: paused;
+}
+
+.plastic-surgery-gallery .images {
+  width: max-content;
+  flex: 0 0 auto;
+  gap: 2rem;
+  height: min(500px, 65vh);
+}
+
+.plastic-surgery-gallery .images img {
+  width: auto;
+  max-width: none;
+  height: 100%;
+  flex: 0 0 auto;
+  object-fit: contain;
+  margin-bottom: 0;
+}
+
+@keyframes scrollPlasticSurgery {
+  to {
+    transform: translateX(calc(-100% + 100cqw));
+  }
+}
+
 
 @media only screen and (orientation: portrait) {
 
