@@ -83,16 +83,20 @@ a:hover {
 }
 
 .refresh-button {
-  position: absolute;
-  top: calc(100% + 0.5rem);
-  left: 0;
+  position: static;
   padding: 0;
   border: 0;
   background: transparent;
   color: black;
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   line-height: 1;
   cursor: pointer;
+}
+
+.portfolio-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
 }
 
 .refresh-button:hover {
